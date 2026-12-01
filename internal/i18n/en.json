@@ -498,6 +498,7 @@
   "general.allowButton": "&Allow",
   "general.apply": "Apply",
   "general.applyButton": "&Apply",
+  "general.borderAnimation": "I need to think",
   "general.cancel": "Cancel",
   "general.cancelButton": "&Cancel",
   "general.clear": "Clear",
@@ -1338,5 +1339,12 @@
   "apps.invalidPadding": "Side padding must be zero or a positive integer",
   "apps.remove": "Remove App",
   "apps.removeFailed": "Could not remove {name}: {error}",
-  "apps.removed": "Removed app {name}"
+  "apps.removed": "Removed app {name}",
+  "borderAnimation.delay": "Delay (ms)",
+  "borderAnimation.invalidNumber": "{field} must be a number from {min} to {max}",
+  "borderAnimation.length": "Length",
+  "borderAnimation.rgb": "Think in color",
+  "borderAnimation.start": "&Think",
+  "borderAnimation.text": "I need to think extra hard",
+  "borderAnimation.turnOff": "&Enough thinking"
 }
